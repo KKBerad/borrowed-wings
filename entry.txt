@@ -1,0 +1,4 @@
+Name: Borrowed Wings
+Hook: A flightless chick who borrows one bird's flight each dawn must cross a canyon that never stays the same.
+Core loop: In 30 seconds you pick a wing, dive to gain speed, glide through wind rings, snatch seeds mid-air, and land before the borrowed flight fades.
+Why replay: Every run remixes the canyon, wind and predators, and twelve borrowable wings open different routes, risks and records, so each dawn asks for a new plan and one more try.
